@@ -10,7 +10,16 @@ layout: default
       {% if page.topic %}<span>{{ page.topic | escape }}</span>{% endif %}
     </p>
   </header>
-  <div class="post-body">
-    {{ content }}
+  <div class="post-reading">
+    <aside class="post-toc" hidden>
+      <details>
+        <summary>本页目录</summary>
+        <nav aria-label="本页目录"></nav>
+      </details>
+    </aside>
+    <div class="post-body">
+      {{ content }}
+    </div>
   </div>
 </article>
+<script defer src="{{ '/assets/post.js' | relative_url }}"></script>
