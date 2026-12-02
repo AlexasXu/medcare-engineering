@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<section class="intro" aria-labelledby="site-title">
+  <h1 id="site-title">{{ site.title }}</h1>
+  <p>{{ site.description }}</p>
+</section>
+<section class="archive" id="posts" aria-labelledby="archive-title">
+  <h2 id="archive-title">文章</h2>
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <article class="entry">
+        <p class="post-meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time>
+          {% if post.topic %}<span>{{ post.topic | escape }}</span>{% endif %}
+        </p>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        {% if post.description %}<p class="entry-summary">{{ post.description | escape }}</p>{% endif %}
+      </article>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

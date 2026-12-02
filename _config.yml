@@ -1,0 +1,20 @@
+title: 医养技术笔记
+description: 记录医养大模型在数据、后训练和评测中的实践。
+lang: zh-CN
+url: https://alexasxu.github.io
+baseurl: /medcare-engineering
+repository: AlexasXu/medcare-engineering
+timezone: Asia/Shanghai
+permalink: /posts/:year/:month/:day/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude:
+  - README.md
